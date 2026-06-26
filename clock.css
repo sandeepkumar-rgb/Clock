@@ -1,0 +1,30 @@
+.body{
+    background-image: url(pictures/clock.png) ;
+    background-size: cover;
+}
+.clockcontain{
+
+
+
+display: flex;
+
+justify-content: center;
+}
+.clock{
+    
+font-size: 77px;
+    
+color: white;
+    
+opacity: 70%;
+    
+position: absolute;
+    
+top: 136px;
+}
+
+.weeks{
+    color: white;
+    margin-top: 218px;
+    font-size: 27px;
+}
